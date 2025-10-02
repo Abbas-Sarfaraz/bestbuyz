@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Best-Buyz</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+
+</head>
+<body>
+    
+    <header>
+        <div class="navbar-1 fixed-top">
+            <div class="logo">
+            <a href="#" class="page-link">BestBuyz</a>
+            </div>
+            <div class="search-box">
+                <input id="search" class="search-" type="text" placeholder="Search here">
+            </div>
+        </div>
+
+        <div class="navbar-2 fixed-top">
+
+            <nav class="navbar navbar-expand-lg ">
+  <div class="container-fluid">
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#about">About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#products">Products</a>
+        </li>
+         <li class="nav-item">
+          <a class="nav-link" href="#newarrival">New Arrivals</a>
+        </li>
+         <li class="nav-item">
+          <a class="nav-link" href="#footer">Contact</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="icons">
+    <a href="#" class="page-icon"> <i class="fa-solid fa-cart-plus"></i> </a>
+    <a href="#" class="page-icon"> <i class="fa-solid fa-user"></i> </a>
+</div>
+
+        </div>
+
+    </header>
+
+    <!--Header Completed-->
+
+    <section class="banner">
+      <div class="hero-content">
+        <h1>Discover Everyday Essentials- Selected Especially For You</h1>
+        <p>We bring you quality products, fair prices, and fast delivery — a carefully curated collection of hand-picked items designed to make your life simpler, more convenient, and filled with the joy of effortless shopping.</p>
+        
+        <div class="buttons">
+          <a href="#" class="btn">Shop Now</a>
+          <a href="#" class="btn">Our Products</a>
+        </div>
+        
+      </div>
+    </section>
+
+    <!-- Hero Section Completed. -->
+
+    <section class="about" id="about">
+
+      <div class="heading-center">
+        <h3>Why Choose Us?</h3>
+      </div>
+
+      <div class="container">
+        <div class="row g-3">
+
+          <div class="col-md-4 col-12">
+            <div class="card shadow-sm p-2">
+              <img src="images/delivery.png" alt="delivery">
+              <div class="card-body">
+                <h5 class="card-title">Fast Delivery</h5>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4 col-12">
+            <div class="card shadow-sm p-2">
+              <img src="images/cash.png" alt="cash">
+              <div class="card-body">
+                <h5 class="card-title">Cash On Delivery</h5>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4 col-12">
+            <div class="card shadow-sm p-2">
+              <img src="images/return.png" alt="return">
+              <div class="card-body">
+                <h5 class="card-title">Easy Return</h5>
+              </div>
+            </div>
+          </div>
+
+          <!-- row ended-->
+        </div>
+      </div>
+    </section>
+
+
+    <!--about section completed.-->
+
+    <section onkeyup="search()" class="products" id="products">
+      <div class="heading-center">
+        <h3>Products</h3>
+      </div>
+
+            <div class="nofile">
+            <p>Sorry, No items Found.</p>
+          </div>
+
+      <div class="container" id="search-">
+        <div class="row g-4">
+
+          <div class="nofile">
+            <p>Sorry, No items Found.</p>
+          </div>
+
+
+          <div class="col-md-3 col-12">
+            <div class="card shadow-sm p-2">
+              <img src="images/product/handsfree.webp" alt="handsfree" style="height: 200px; width: 200px;">
+              <h5 class="card-title">Handsfree</h5>
+              <div class="contact--">
+                <p>Rs: 299</p>
+                <a href="#" class="btn"> Buy Now</a>
+              </div>
+              
+            </div>
+          </div>
+
+          <div class="col-md-3 col-12">
+            <div class="card shadow-sm p-2">
+              <img src="images/product/cable.webp" alt="csble" style="height: 200px; width: 200px;">
+              <h5 class="card-title">Type C Cable</h5>
+              <div class="contact--">
+                <p>Rs: 399</p>
+                <a href="#" class="btn"> Buy Now</a>
+              </div>
+              
+            </div>
+          </div>
+
+          <div class="col-md-3 col-12">
+            <div class="card shadow-sm p-2">
+              <img src="images/product/calculator.avif" alt="calculator" style="height: 200px; width: 200px;">
+              <h5 class="card-title">calculator</h5>
+              <div class="contact--">
+                <p>Rs: 999</p>
+                <a href="#" class="btn"> Buy Now</a>
+              </div>
+              
+            </div>
+          </div>
+
+          <div class="col-md-3 col-12">
+            <div class="card shadow-sm p-2">
+              <img src="images/product/charger.webp" alt="handsfree" style="height: 200px; width: 200px;">
+              <h5 class="card-title">Fast Charger</h5>
+              <div class="contact--">
+                <p>Rs: 699</p>
+                <a href="#" class="btn"> Buy Now</a>
+              </div>
+              
+            </div>
+          </div>
+
+          <div class="col-md-3 col-12">
+            <div class="card shadow-sm p-2">
+              <img src="images/product/gemoetry.avif" alt="geometry" class="img-fluid text-center" style="height: 200px; width: 200px;">
+              <h5 class="card-title">Geometry Box</h5>
+              <div class="contact--">
+                <p>Rs: 349</p>
+                <a href="#" class="btn"> Buy Now</a>
+              </div>
+              
+            </div>
+          </div>
+
+          <div class="col-md-3 col-12">
+            <div class="card shadow-sm p-2">
+              <img src="images/product/bag-new.jpg" alt="bag" style="height: 200px; width: 200px;">
+              <h5 class="card-title">School Bag</h5>
+              <div class="contact--">
+                <p>Rs: 3K</p>
+                <a href="#" class="btn"> Buy Now</a>
+              </div>
+              
+            </div>
+          </div>
+
+          <div class="col-md-3 col-12">
+            <div class="card shadow-sm p-2">
+              <img src="images/product/headphone.webp" alt="Headphone" style="height: 200px; width: 200px;">
+              <h5 class="card-title">Headphone</h5>
+              <div class="contact--">
+                <p>Rs: 899</p>
+                <a href="#" class="btn"> Buy Now</a>
+              </div>
+              
+            </div>
+          </div>
+
+          <div class="col-md-3 col-12">
+            <div class="card shadow-sm p-2">
+              <img src="images/product/highlighter.avif" alt="highlighter" style="height: 200px; width: 200px;">
+              <h5 class="card-title">Highlighter</h5>
+              <div class="contact--">
+                <p>Rs: 60</p>
+                <a href="#" class="btn"> Buy Now</a>
+              </div>
+              
+            </div>
+          </div>
+
+          <div class="col-md-3 col-12">
+            <div class="card shadow-sm p-2">
+              <img src="images/product/LaunchBox.avif" alt="LaunchBox" style="height: 200px; width: 200px;">
+              <h5 class="card-title">Launch Box</h5>
+              <div class="contact--">
+                <p>Rs: 400</p>
+                <a href="#" class="btn"> Buy Now</a>
+              </div>
+              
+            </div>
+          </div>
+
+          <div class="col-md-3 col-12">
+            <div class="card shadow-sm p-2">
+              <img src="images/product/marker.avif" alt="marker" style="height: 200px; width: 200px;">
+              <h5 class="card-title">Whiteboard Marker</h5>
+              <div class="contact--">
+                <p>Rs: 60</p>
+                <a href="#" class="btn"> Buy Now</a>
+              </div>
+              
+            </div>
+          </div>
+
+          <div class="col-md-3 col-12">
+            <div class="card shadow-sm p-2">
+              <img src="images/product/scissor.avif" alt="Scissor" style="height: 200px; width: 200px;">
+              <h5 class="card-title">Scissor</h5>
+              <div class="contact--">
+                <p>Rs: 150</p>
+                <a href="#" class="btn"> Buy Now</a>
+              </div>
+              
+            </div>
+          </div>
+
+          <div class="col-md-3 col-12">
+            <div class="card shadow-sm p-2">
+              <img src="images/product/watercolor.avif" alt="Water Color" style="height: 200px; width: 200px;">
+              <h5 class="card-title">Water Color</h5>
+              <div class="contact--">
+                <p>Rs: 250</p>
+                <a href="#" class="btn"> Buy Now</a>
+              </div>
+              
+            </div>
+          </div>
+<div class="col-12 text-center">
+  <a href="#" class="btn buttons">Load More</a>
+</div>
+          <!--row ended.-->
+        </div>
+      </div>
+
+
+    </section>
+
+    <!--product section ended.-->
+
+    <section class="newarrival" id="newarrival">
+      <div class="heading-center">
+        <h3>#New Arrivals</h3>
+      </div>
+
+      <div class="container">
+
+        <div class="row">
+          <div class="col-md-6 col-12">
+            <img src="images/product/Girl Bag for office University.avif" alt="Girl bag" class="img-fluid">
+          </div>
+
+          <div class="col-md-6 col-12">
+            <h4>Girl bag For Office Or University</h4>
+            <ul>
+              <li>Spacious & Organized: Multiple compartments to carry books, laptop, and daily essentials.</li>
+              <li>Stylish & Professional: Elegant design suitable for both office and university use.</li>
+              <li>Durable & Lightweight: Made with strong material for everyday wear and tear.</li>
+              <li>Comfortable to Carry: Adjustable straps for easy and convenient use all day.</li>
+            </ul>
+
+            <a href="#" class="btn">Buy Now</a>
+          </div>
+
+          <!--Row Ended.-->
+        </div>
+
+          <div class="row">
+
+          <div class="col-md-6 col-12">
+            <h4>Heart Beat Logo Print Winter Track Suit</h4>
+            <ul>
+              <li>Trendy Design: Features a stylish heartbeat logo print that adds a unique, modern touch to your winter wardrobe.</li>
+              <li>Warm & Cozy: Designed to keep you comfortably warm throughout chilly days while maintaining a fashionable appearance.</li>
+              <li>Durable Fabric: Made with strong and lasting quality material.</li>
+              <li>Comfort Fit: Provides a relaxed style for daily casual wear, ensuring all-day comfort without compromising on modern fashion.</li>
+            </ul>
+
+            <a href="#" class="btn">Buy Now</a>
+          </div>
+
+          <div class="col-md-6 col-12 mt-3">
+            <img src="images/product/Heart beat Logo Print Winter Track Suit.avif" alt="Girl bag" class="img-fluid">
+          </div>
+
+          <!--Row Ended.-->
+        </div>
+
+          <div class="row">
+          <div class="col-md-6 col-12">
+            <img src="images/product/Trimux Professional T9 Dragon Style Machine.avif" alt="Girl bag" class="img-fluid">
+          </div>
+
+          <div class="col-md-6 col-12">
+            <h4>Trimux Professional T9 Dragon Style Machine</h4>
+            <ul>
+              <li>Unique Design: Dragon style body gives a bold and premium professional look.</li>
+              <li>Sharp Blades: High-precision cutting blades ensure smooth and clean trimming every time.</li>
+              <li>Powerful Motor: Strong motor delivers consistent performance without pulling or snagging.</li>
+              <li>Easy Handling: Lightweight design provides comfort and control for long use.</li>
+            </ul>
+
+            <a href="#" class="btn">Buy Now</a>
+          </div>
+
+          <!--Row Ended.-->
+        </div>
+
+        <!--Container ended.-->
+      </div>
+    </section>
+
+    <!--newarrival section completed.-->
+
+    <footer id="footer">
+      <div class="container">
+        <div class="row">
+
+          <div class="col-md-4 col-12">
+            <h4>BestBuyz</h4>
+            <div class="media">
+              <a href="#" class="page-link"><i class="fa-brands fa-facebook"></i></a>
+              <a href="#" class="page-link"><i class="fa-solid fa-envelope"></i></a>
+              <a href="#" class="page-link"><i class="fa-brands fa-square-instagram"></i></a>
+            </div>
+          </div>
+
+
+          <div class="col-md-4 col-12">
+            <h5>Products</h5>
+            <ul>
+              <li>Headphone</li>
+              <li>Handsfree</li>
+              <li>Water bottle</li>
+            </ul>
+          </div>
+
+          <div class="col-md-4 col-12">
+            <h5>Contact</h5>
+            <div class="link-1">
+              <i class="fa-brands fa-facebook"></i>
+              <a href="#" class="page-link">facebook.com/bestbuyz</a>
+            </div>
+
+            <div class="link-1">
+              <i class="fa-brands fa-linkedin"></i>
+              <a href="#" class="page-link">linkedin.com/bestbuyz</a>
+            </div>
+
+            <div class="link-1">
+              <i class="fa-solid fa-envelope"></i>
+              <a href="#" class="page-link">bestbuyz@gmail.com</a>
+            </div>
+          </div>
+
+        </div>
+
+
+        <!--Container ended.-->
+      </div>
+    </footer>
+
+    <!--Footer Completed.-->
+
+
+    <script src="script.js"></script>
+    <script src="bootstrap.min.js"></script>
+    
+</body>
+</html>
